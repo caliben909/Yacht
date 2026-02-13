@@ -1,0 +1,23 @@
+{
+  "name": "skewdex-arb-bot",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test src/core/*.js",
+    "deploy": "node Deploy/deploy.js"
+  },
+  "dependencies": {
+    "ethers": "^6.7.1",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0",
+    "axios": "^1.6.0",
+    "decimal.js": "^10.4.3"
+  },
+  "devDependencies": {
+    "hardhat": "^2.19.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
